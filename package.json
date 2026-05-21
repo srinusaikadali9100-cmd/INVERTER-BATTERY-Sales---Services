@@ -1,0 +1,12 @@
+{
+  "name": "inverter-project",
+  "version": "1.0.0",
+  "description": "Inverter business project with a simple Node.js backend database",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

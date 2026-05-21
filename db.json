@@ -1,0 +1,213 @@
+{
+  "orders": [
+    {
+      "id": "ORD-1779368086689",
+      "datetime": "21/5/2026, 6:24:46 pm",
+      "product": "LUMINOUS INVERTRES BATTARES 135AH - 800VA — ৳ 19000.00",
+      "name": "i love you amma nanna",
+      "email": "kadalisrinusai@gmail.com",
+      "phone": "0909090909",
+      "message": "hi",
+      "address": "hi",
+      "price": "৳ 19000.00"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "LUMINOUS INVERTRES BATTARES 135AH - 800VA",
+      "category": "luminous",
+      "price": 19000,
+      "description": "capacity: 135ah(48 MONTHS) - 800va.",
+      "image": "shopping.webp"
+    },
+    {
+      "id": 2,
+      "name": "LUMINOUS INVERTRES BATTARES 150AH - 900VA",
+      "category": "luminous",
+      "price": 19000,
+      "description": "capacity: 150ah(60 MONTHS) - 900va.",
+      "image": "LUMINOUS-INVERLAST-ILTT-18000N-1.jpg"
+    },
+    {
+      "id": 3,
+      "name": "LUMINOUS INVERTRES BATTARES 160AH - 900VA",
+      "category": "luminous",
+      "price": 19000,
+      "description": "capacity: 160ah(66 MONTHS) - 900va.",
+      "image": "61ozuWj0WcL._SL1500_.jpg"
+    },
+    {
+      "id": 4,
+      "name": "LUMINOUS INVERTRES BATTARES 160AH - 1050VA",
+      "category": "luminous",
+      "price": 19000,
+      "description": "capacity: 160ah(66 MONTHS) - 1050va.",
+      "image": "Eco-watt-neo-1050-ILTT20060.jpeg"
+    },
+    {
+      "id": 5,
+      "name": "LUMINOUS INVERTRES BATTARES 200AH - 1050VA",
+      "category": "luminous",
+      "price": 19000,
+      "description": "capacity: 200ah(48 MONTHS) - 1050va.",
+      "image": "200ah.webp"
+    },
+    {
+      "id": 6,
+      "name": "LUMINOUS INVERTRES BATTARES 200AH - 1050VA",
+      "category": "luminous",
+      "price": 19000,
+      "description": "capacity: 200ah(60 MONTHS) - 1050va.",
+      "image": "Eco-watt-neo-1050-ILTT25060 - Copy.jpeg"
+    },
+    {
+      "id": 7,
+      "name": "LUMINOUS INVERTRES BATTARES 200AH - 1050VA",
+      "category": "luminous",
+      "price": 19000,
+      "description": "capacity: 200ah(66 MONTHS) - 1050va.",
+      "image": "346_Luminous_Ultra Charge_UCTT-25066-200AH.png"
+    },
+    {
+      "id": 8,
+      "name": "EXIDE INVERTRES BATTARES 150AH - 900VA",
+      "category": "luminous",
+      "price": 19000,
+      "description": "capacity: 150ah(48 months) - 900va.",
+      "image": "690f1d93e84dd912ac82198f.jpg"
+    },
+    {
+      "id": 9,
+      "name": "EXIDE INVERTRES BATTARES 150AH - 900VA",
+      "category": "luminous",
+      "price": 19000,
+      "description": "capacity: 150ah(60 months) - 900va.",
+      "image": "610t5YvRO+L._SL1500_.jpg"
+    },
+    {
+      "id": 10,
+      "name": "EXIDE INVERTRES BATTARES 200AH - 1125VA",
+      "category": "luminous",
+      "price": 19000,
+      "description": "capacity: 200ah(48 months) - 1125va.",
+      "image": "690f1d93e84dd912ac82198f.jpg"
+    },
+    {
+      "id": 11,
+      "name": "EXIDE INVERTRES BATTARES 200AH - 1125VA",
+      "category": "luminous",
+      "price": 19000,
+      "description": "capacity: 200ah(60 months) - 1125va.",
+      "image": "71T0e20eSOL._SX679_.jpg"
+    },
+    {
+      "id": 12,
+      "name": "EXIDE EL INVERTRES BATTARES 150AH - 900VA",
+      "category": "luminous",
+      "price": 19000,
+      "description": "capacity: 150ah(36 months) - 900va.",
+      "image": "WhatsApp Image 2026-05-16 at 2.46.02 PM.jpeg"
+    },
+    {
+      "id": 13,
+      "name": "EXIDE EL INVERTRES BATTARES 150AH - 900VA",
+      "category": "luminous",
+      "price": 19000,
+      "description": "capacity: 150ah(48 months) - 900va.",
+      "image": "WhatsApp Image 2026-05-16 at 2.46.01 PM (1).jpeg"
+    },
+    {
+      "id": 14,
+      "name": "EXIDE EL INVERTRES BATTARES 200AH - 900VA",
+      "category": "luminous",
+      "price": 19000,
+      "description": "capacity: 2000ah(48 months) - 1125va.",
+      "image": "WhatsApp Image 2026-05-16 at 2.46.00 PM.jpeg"
+    },
+    {
+      "id": 15,
+      "name": "EXIDE EL INVERTRES BATTARES 200AH - 900VA",
+      "category": "luminous",
+      "price": 19000,
+      "description": "capacity: 200ah(72 months) - 1125va.",
+      "image": "WhatsApp Image 2026-05-16 at 2.46.01 PM.jpeg"
+    },
+    {
+      "id": 16,
+      "name": "AMARON INVERTRES BATTARES 130AH - 750VA",
+      "category": "luminous",
+      "price": 19000,
+      "description": "capacity: 130ah(36 months) - 750va.",
+      "image": "WhatsApp Image 2026-05-16 at 3.38.59 PM (1).jpeg"
+    },
+    {
+      "id": 17,
+      "name": "AMARON INVERTRES BATTARES 150AH - 950VA",
+      "category": "luminous",
+      "price": 19000,
+      "description": "capacity: 150ah'S'(54 months) - 950va.",
+      "image": "56-hb1250a-pure-sine-wave-inverter-with-am150tt54-15-amaron-original-imahbbhgmysxsrus.webp"
+    },
+    {
+      "id": 18,
+      "name": "AMARON INVERTRES BATTARES 150AH - 950VA",
+      "category": "luminous",
+      "price": 19000,
+      "description": "capacity: 150ah(42 MONTHS) - 950va.",
+      "image": "WhatsApp Image 2026-05-16 at 3.38.59 PM.jpeg"
+    },
+    {
+      "id": 19,
+      "name": "AMARON INVERTRES BATTARES 150AH - 950VA",
+      "category": "luminous",
+      "price": 19000,
+      "description": "capacity: 150ah(54 MONTHS) - 950va.",
+      "image": "56-hb1250a-pure-sine-wave-inverter-with-am150tt54-15-amaron-original-imahbbhgmysxsrus.webp"
+    },
+    {
+      "id": 20,
+      "name": "AMARON INVERTRES BATTARES 200AH - 950VA",
+      "category": "luminous",
+      "price": 19000,
+      "description": "capacity: 200ah(42 months) - 900va.",
+      "image": "WhatsApp Image 2026-05-16 at 3.38.59 PM.jpeg"
+    },
+    {
+      "id": 21,
+      "name": "AMARON INVERTRES BATTARES 200AH - 950VA",
+      "category": "luminous",
+      "price": 19000,
+      "description": "capacity: 200ah(54 months) - 900va.",
+      "image": "60-hb950a-pure-sine-wave-inverter-with-am200tt54-15-amaron-original-imahbbhhgyzdbg2f.webp"
+    },
+    {
+      "id": 22,
+      "name": "AMAZE INVERTRES BATTARES 100AH - 700VA",
+      "category": "luminous",
+      "price": 19000,
+      "description": "capacity: 100ah(36 MONTHS) - 700va.",
+      "image": "2036st-aq-900-square-wave-inverter-amaze-original-imagbuftp7sjypzp.webp"
+    },
+    {
+      "id": 23,
+      "name": "AMAZE INVERTRES BATTARES 135AH - 700VA",
+      "category": "luminous",
+      "price": 19000,
+      "description": "capacity: 135ah(48 months) - 900va.",
+      "image": ""
+    },
+    {
+      "id": 24,
+      "name": "AMAZE INVERTRES BATTARES 150AH - 900VA",
+      "category": "luminous",
+      "price": 19000,
+      "description": "capacity: 150ah(60 months) - 900va.",
+      "image": ""
+    }
+  ],
+  "settings": {
+    "password": "950231",
+    "email": "srinusaikadali9100@gmail.com"
+  }
+}

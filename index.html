@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enivator Shop | Premium Inverters & Solar Backup</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand">INVERTERS</a>
+      <nav class="nav-links">
+        <a href="#products">Products</a>
+        <a href="#features">Why Enivator</a>
+        <a href="#booking">Book Order</a>
+        <a href="admin.html" class="admin-link">Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Smart Backup for Every Home</span>
+          <h1>INVERTERS & BATTERES  sales & services </h1>
+          <p>Discover 25 powerful inverter models with high-resolution photos, easy booking, and shopping experience for customers and admins.</p>
+          <div class="hero-actions">
+            <a href="#products" class="btn btn-primary">Browse Products</a>
+            <a href="#booking" class="btn btn-secondary">Book Your product</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="WhatsApp Image 2026-05-16 at 3.32.51 PM.jpeg" >
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="section products-section">
+      <div class="container section-head">
+        <p class="section-label">Product Gallery</p>
+        <h2>25 Inverter Models Designed for Online Sales</h2>
+      </div>
+      <div class="product-toolbar">
+        <input id="searchInput" type="search" placeholder="Search by model name or type" aria-label="Search products" />
+        <span id="productCount"></span>
+      </div>
+      <div id="productGrid" class="product-grid"></div>
+    </section>
+
+    <section id="features" class="section features-section">
+      <div class="container section-head">
+        <p class="section-label">Why Choose Enivator</p>
+        <h2>Attractive design, clear booking flow, and powerful admin control</h2>
+      </div>
+      <div class="feature-cards">
+        <article class="feature-card">
+          <h3>Modern Visual Design</h3>
+          <p>Clean layouts, strong imagery, and responsive pages that make every inverter look premium.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Easy Booking Flow</h3>
+          <p>Users can select a product, submit booking details, and instantly confirm their order.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Admin Order Dashboard</h3>
+          <p>View all incoming orders, customer details, and manage bookings from a dedicated admin screen.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="booking" class="section booking-section">
+      <div class="container section-head">
+        <p class="section-label">Book Your Inverter</p>
+        <h2>Reserve an inverter and send details to the admin</h2>
+      </div>
+      <div class="booking-grid">
+        <div class="booking-form-card">
+          <h3>Book Now</h3>
+          <form id="orderForm">
+            <label for="selectedProduct">Selected product</label>
+            <input id="selectedProduct" name="selectedProduct" type="text" readonly value="Enivator SolarMax 1500" />
+
+            <label for="customerName">Full Name</label>
+            <input id="customerName" name="customerName" type="text" placeholder="John Doe" required />
+
+            <label for="customerEmail">Email</label>
+            <input id="customerEmail" name="customerEmail" type="email" placeholder="you@example.com" required />
+
+            <label for="customerPhone">Phone</label>
+            <input id="customerPhone" name="customerPhone" type="tel" placeholder="01X-XXXXXXX" required />
+
+            <label for="customerMessage">Message for Admin</label>
+            <textarea id="customerMessage" name="customerMessage" rows="4" placeholder="Enter any installation notes or questions" required></textarea>
+
+            <label for="deliveryAddress">Delivery Address</label>
+            <textarea id="deliveryAddress" name="deliveryAddress" rows="4" placeholder=" D-No, Street, City, State, Pincode " required></textarea>
+
+            <button type="submit" class="btn btn-primary">Submit Booking</button>
+            <p class="form-note">Once submitted, the order details are saved and can be reviewed by the admin.</p>
+          </form>
+          <div id="orderMessage" class="order-message"></div>
+        </div>
+        <div class="booking-highlight-card">
+          <h3>Featured Sales Benefits</h3>
+          <ul>
+            <li>Instant product selection and booking.</li>
+            <li>Clear pricing and product specs.</li>
+            <li>Easy admin review of customer orders.</li>
+          </ul>
+          <p>Use the admin link in the header to review all submitted bookings.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Inverter. Designed for online inverter sales with a modern shopping experience.</p>
+      <a href="#home">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
