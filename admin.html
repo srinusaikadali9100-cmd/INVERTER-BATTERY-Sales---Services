@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enivator Admin | Order Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header admin-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Enivator Admin</a>
+      <nav class="nav-links">
+        <a href="index.html">Shop</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="admin-main">
+    <section class="admin-login-card">
+      <h1>Admin Login</h1>
+      <p>Enter the admin password to view incoming orders.</p>
+      <form id="adminLoginForm">
+        <label for="adminPassword">Password</label>
+        <input id="adminPassword" type="password" placeholder="Enter password" required />
+        <button type="submit" class="btn btn-primary">Login</button>
+      </form>
+      <div id="adminLoginMessage" class="order-message"></div>
+    </section>
+
+    <section id="adminDashboard" class="admin-dashboard hidden">
+      <div class="container section-head">
+        <p class="section-label">Order Dashboard</p>
+        <h2>Customer Bookings</h2>
+      </div>
+      <div class="admin-actions">
+        <button id="refreshOrders" class="btn btn-secondary">Refresh Orders</button>
+        <button id="clearOrders" class="btn btn-danger">Clear All Orders</button>
+      </div>
+      <div class="orders-table-wrapper">
+        <table class="orders-table">
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Product</th>
+              <th>Name</th>
+              <th>Email</th>
+              <th>Phone</th>
+              <th>Message</th>
+              <th>Address</th>
+              <th>Price</th>
+            </tr>
+          </thead>
+          <tbody id="ordersBody"></tbody>
+        </table>
+      </div>
+      <div id="noOrdersMessage" class="order-message"></div>
+
+      <div class="container section-head" style="margin-top: 60px;">
+        <p class="section-label">Product Management</p>
+        <h2>All Products</h2>
+      </div>
+      <div class="admin-actions">
+        <button id="refreshProducts" class="btn btn-secondary">Refresh Products</button>
+        <button id="addProductButton" class="btn btn-primary" type="button">Add Product</button>
+      </div>
+      <div class="products-management-wrapper">
+        <div id="productsGrid" class="products-grid"></div>
+        <div id="noProductsMessage" class="order-message"></div>
+      </div>
+
+      <div class="admin-settings-card">
+        <h3>Admin Settings</h3>
+        <form id="adminSettingsForm">
+          <label for="adminEmail">Admin Email</label>
+          <input id="adminEmail" type="email" placeholder="admin@example.com" required />
+
+          <label for="newAdminPassword">New Password</label>
+          <input id="newAdminPassword" type="password" placeholder="Enter new password" />
+
+          <label for="confirmAdminPassword">Confirm Password</label>
+          <input id="confirmAdminPassword" type="password" placeholder="Confirm new password" />
+
+          <button type="submit" class="btn btn-primary">Save Settings</button>
+        </form>
+        <p class="form-note">Default admin password is <strong>admin</strong>. Update it here and set the admin email for order notifications.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Edit Product Modal -->
+  <div id="editProductModal" class="modal hidden">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 id="editModalTitle">Edit Product</h3>
+        <button class="modal-close" onclick="closeEditModal()">&times;</button>
+      </div>
+      <form id="editProductForm">
+        <input type="hidden" id="editProductId" />
+        
+        <label for="editProductName">Product Name</label>
+        <input id="editProductName" type="text" placeholder="Enter product name" required />
+        
+        <label for="editProductCategory">Category</label>
+        <input id="editProductCategory" type="text" placeholder="Enter product category" required />
+        
+        <label for="editProductDescription">Description</label>
+        <textarea id="editProductDescription" placeholder="Enter product description" rows="3" required></textarea>
+        
+        <label for="editProductPrice">Price (৳)</label>
+        <input id="editProductPrice" type="number" placeholder="Enter price" required />
+        
+        <label for="editProductImage">Photo</label>
+        <div class="edit-photo-preview">
+          <img id="editPhotoPreview" src="" alt="Product photo" />
+        </div>
+        <input id="editProductImage" type="text" placeholder="Enter image filename or URL" />
+        <label for="editProductFile">Upload image file</label>
+        <input id="editProductFile" type="file" accept="image/*" />
+        <label for="pasteImageArea">Paste image from clipboard</label>
+        <div id="pasteImageArea" class="paste-area" contenteditable="true" aria-label="Paste image here"></div>
+        <small>Paste image directly here, upload a file, or enter an image URL.</small>
+        
+        <div class="modal-actions">
+          <button id="saveProductButton" type="submit" class="btn btn-primary">Save Changes</button>
+          <button type="button" class="btn btn-secondary" onclick="closeEditModal()">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <footer class="site-footer admin-footer">
+    <div class="container footer-inner">
+      <p>Enivator admin dashboard to review customer bookings and manage orders.</p>
+    </div>
+  </footer>
+
+  <script src="admin.js"></script>
+</body>
+</html>
